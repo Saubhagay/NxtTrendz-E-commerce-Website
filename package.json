@@ -1,4 +1,9 @@
 {
+  "homepage": "https://Saubhagay.github.io/NxtTrendz-E-commerce-Website",
+  "scripts": {
+    "predeploy": "echo Deploying...",
+    "deploy": "gh-pages -d ."
+  },
   "devDependencies": {
     "gh-pages": "^6.3.0"
   }
